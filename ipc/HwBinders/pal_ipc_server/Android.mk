@@ -31,7 +31,8 @@ LOCAL_SHARED_LIBRARIES := \
 LOCAL_HEADER_LIBRARIES := \
     libspf-headers \
     libarosal_headers \
-    libacdb_headers
+    libacdb_headers \
+    libarpal_headers
 
 include $(BUILD_SHARED_LIBRARY)
 
